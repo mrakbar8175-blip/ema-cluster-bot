@@ -1,7 +1,7 @@
 {
   "current_regime": "BULLISH",
   "confirmed_at": "2026-12-21 01:25:42 UTC",
-  "candles_in_regime": 11,
-  "last_raw_regime": "NEUTRAL",
-  "raw_confidence": 0.0
+  "candles_in_regime": 1,
+  "last_raw_regime": "BEARISH",
+  "raw_confidence": 1.0
 }
